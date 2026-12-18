@@ -73,7 +73,7 @@ export const ru = {
     segmentFiat: 'Фиат',
     hiddenZeroBalance: 'Активы с нулевым балансом скрыты',
     noPositiveBalance: 'Нет активов с положительным балансом',
-    hideSmallBalances: 'Скрыть балансы меньше $1',
+    hideSmallBalances: 'Скрыть балансы <\u00a0$1',
     allSmallHidden: 'Все балансы меньше $1 скрыты',
     balancesError: 'Не удалось загрузить балансы',
     withdrawAction: 'Вывести',

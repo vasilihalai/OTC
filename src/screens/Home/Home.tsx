@@ -117,7 +117,8 @@ export function Home() {
 
       <Panel radius="16px 16px 0 0" padding="20px 0">
         <h2 className="home__panel-heading">{ru.home.depositAccountTitle}</h2>
-        <div className="home__segment">
+        {/* Tabs and the filter share a row; on a screen too narrow for both the filter drops under the tabs. */}
+        <div className="home__asset-controls">
           <SegmentedControl
             options={[
               { value: 'crypto', label: ru.home.segmentCrypto },
@@ -126,9 +127,7 @@ export function Home() {
             value={selectedGroup}
             onChange={setSelectedGroup}
           />
-        </div>
-        <div className="home__balance-filter">
-          <Checkbox checked={hideSmall} onChange={setHideSmall} label={ru.home.hideSmallBalances}/>
+          <Checkbox size="s" checked={hideSmall} onChange={setHideSmall} label={ru.home.hideSmallBalances}/>
         </div>
         {/* Keyed by the tab: the other group's rows arrive as a list, not one by one as their tickers differ. */}
         <div key={selectedGroup} className="home__assets stagger">

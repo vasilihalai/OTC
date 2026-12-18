@@ -70,14 +70,27 @@
   color: var(--text-body);
 }
 
-.home__segment {
+.home__asset-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
   padding: 0 16px;
   margin: 8px 0;
 }
 
-.home__balance-filter {
-  padding: 4px 16px 8px;
-  font-size: 14px;
+/* Takes what the tabs leave, its label wrapping to two lines (32px, under the tabs' 36) if it must;
+   only with less than 110px left does it drop under the tabs. */
+.home__asset-controls .checkbox {
+  flex: 1 1 110px;
+  min-width: 0;
+  justify-content: flex-end;
+}
+
+@media (max-width: 340px) {
+  .home__asset-controls .checkbox {
+    justify-content: flex-start;
+  }
 }
 
 .home__assets-error {

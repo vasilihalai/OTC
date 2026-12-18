@@ -65,3 +65,19 @@
   line-height: 20px;
   color: var(--text-quiet);
 }
+
+.checkbox--small {
+  align-items: center;
+  gap: 6px;
+}
+
+.checkbox--small .checkbox__box {
+  width: 16px;
+  height: 16px;
+  margin-top: 0;
+}
+
+.checkbox--small .checkbox__label {
+  font-size: 13px;
+  line-height: 16px;
+}
